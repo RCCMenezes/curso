@@ -31,3 +31,7 @@ Como alternativa, crie um **Static Site** manualmente e configure:
 ## Conteúdo
 
 O guião extenso encontra-se em `Guiao_Formacao_Data_Science.md`. As notas específicas de cada slide estão integradas na apresentação e podem ser mostradas com a tecla `N`.
+
+## Licença
+
+MIT (ver [LICENSE](LICENSE)), de Ronaldo.
